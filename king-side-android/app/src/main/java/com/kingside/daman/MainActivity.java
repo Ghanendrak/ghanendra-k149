@@ -21,7 +21,7 @@ public class MainActivity extends Activity {
   @JavascriptInterface public String getHistory() {
    HttpURLConnection c = null;
    try {
-    URL u = new URL("https://draw.ar-lottery01.com/WinGo/WinGo_1M/GetHistoryIssuePage.json");
+    URL u = new URL("https://draw.ar-lottery01.com/WinGo/WinGo_1M/GetHistoryIssuePage.json?pageNo=1&pageSize=100");
     c = (HttpURLConnection)u.openConnection(); c.setRequestMethod("GET"); c.setConnectTimeout(12000); c.setReadTimeout(12000);
     c.setRequestProperty("Accept","application/json"); c.setRequestProperty("User-Agent","Mozilla/5.0 Android");
     InputStream in=c.getInputStream(); ByteArrayOutputStream out=new ByteArrayOutputStream(); byte[] buf=new byte[8192]; int n;
